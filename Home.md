@@ -1,0 +1,22 @@
+
+#CharlieWork
+## Project Name: Yet Another Football Database
+###Team Members:
+#####Paulo Alves
+#####Samantha Amador
+#####David Barron
+#####Nic Lam
+#####Luis Lopez
+  
+  
+#### Introduction  
+This purpose of this report is to describe the process involved in creating a useful website with the use of a variety of tools.  Such tools include HTML, CSS, Bootstrap, Django and Javascript.  This report will take you through the process of developing the API, creating a basic structure for the website's pages, collection of the data needed to populate the individual pages, and the process of obtaining proper hosting for the site.  The end goal will be to have an attractive, useful, and easy to use website.  
+  
+#### Problem
+We are living in a time where information at your fingertips is prevalent.  People have become accustomed to being able to find facts and answers to questions with ease.  All a person has to do to find the name of an actor or year a movie was released is pull up their favorite database website and make a quick search and a couple of clicks and they have their answers.  We have become spoiled as a society with the ease of finding this information.  However, some websites and topics make the information-finding less easy.  
+There are millions of football fans in the world.  If these football fans want to find information relating to specific players, teams, or divisions, they have to do more than a couple of clicks and a couple of searches.  To find NFL player information on the NFL website one would have to go to the NFL website, find the team the player plays with, go to the team's site, find the team roster, then click on the player name.  There are a similar number of clicks for team information and little information to be found regarding divisions.  Once on a particular player, team, or division page, it is not very easy to find other players, teams, or divisions.  You essentially have to back and start the process over again.  Even if the process was easy, there is a lot of extra information that crowds the basic stats and facts a person might want to know.  The problem is NFL fans need a database that is quick and easy to use to find the basic facts they need to know.  
+  
+####Use Cases
+Because of the simple and easy to use design of the website, a casual football fan can easily look up basic stats of a particular player, team, or division.  They can start on any of the pages and easily navigate through many different players, teams, and divisions to find the information they desire.  Through each page the user of the website has the opportunity to reach many different destinations.  They can click on the information given for that particular page which will link them to more information regarding that topic and they could follow this process all day to easily access all of the information available on the website regarding NFL players, teams, and divisions.  They could look at photos of players, find heights, find locations of stadiums, find founding dates, and so on for every player, team, or division in the NFL.  
+###### Case #1
+Alex and his friend Steve are driving in Steve's car to go eat dinner.  Alex asks Steve if he saw the Cowboy's game last night.  Steve says he did and comments on how short one of the opponent's offensive tackle's made Tony Romo look when they happened to walk past each other on the field.  Alex says that he is not surprised because the offensive tackle is a couple of inches taller than Tony Romo.  Steve disagrees with Alex and argues that the offensive tackle is the same height as Romo.  They go back and forth for a few seconds and then Alex pulls out his smartphone and goes straight to the yafootballdb.me website.  He quickly finds the information about both players and is able to easily prove to Steve that he is wrong.
