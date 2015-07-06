@@ -25,9 +25,10 @@ Tricia and Janette are planning on going to a Tampa Bay Buccaneers home football
 ###### Case #3
 Jordan is doing some preliminary research for his upcoming fantasy football draft.  There is an abundance of information regarding players' statistics out in the world, but for his preliminary research, Jordan does not want to have to filter through everything he finds to find a few basic facts about different players and teams.  He uses yafootballdb.me  to find team rosters to remind him of players that may be flying under the radar and looks at player pages to find height, weight, and position information.  He also visits each division's page to find out which teams have been the most recent division winners so that he may then scout those teams for players to draft.  With this research using yafootballdb.me Jordan is ahead of everyone else in his fantasy football league. 
 #### Data Scraping 
+#### Building Database Models
+#### Building Tests for Models
 #### Using Apiary to Build API
 #### Setting Up Django
 #### Setting Up Rackspace
 #### Using Bootstrap
 #### Web Design
-#### Building Tests for Models
