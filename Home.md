@@ -43,9 +43,9 @@ Pick an example template from the ones listed on this page.
 We selected http://getbootstrap.com/examples/starter-template/ .  
 Once on the template page we inspected the element through Google Chrome or Firefox and copied the HTML code into our base HTML file.  
 ###### 4. Customize Template  
-We used a file named general.css and imported that into our base HTML file to customize our design on our pages.  This was used to override the default designs that Bootstrap had for fonts, containers, etc.  We also customized the content of the pages to fit the needs of our website.  
-We also chose to download the sorttable.js file from this address:  http://www.kryogenix.org/code/browser/sorttable/sorttable.js .  
-We set a path in our HTML file to include this file so that we could use it to make the tables on our pages sortable.
+Used a file named general.css and import that into the base HTML file to customize the design on your pages.  This is used to override the default designs that Bootstrap has for fonts, containers, etc.  You can also customize the content of the pages to fit the needs of your website.  
+You can also choose to download the sorttable.js file from this address:  http://www.kryogenix.org/code/browser/sorttable/sorttable.js .  
+Set a path in our HTML file to include this file so that you can use it to make the tables on your pages sortable.
 
 
 #### Web Design
