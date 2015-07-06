@@ -35,13 +35,17 @@ Bootstrap is an open-source framework that can be used to easily provide web des
 ###### 1. Download Bootstrap  
 To implement Bootstrap you will first need to go to http://getbootstrap.com/ and click on "Download Bootstrap".  By doing this, you will be getting the current version which is currently v3.3.5. You will have to unzip the file and place it in your project folder.
 ###### 2. Import the bootstrap.min.css file  
-Import the bootstrap.min.css file into your base HTML file so that Bootstrap CSS may be used.
+Set a path to the bootstrap.min.css file in your base HTML file so that Bootstrap CSS may be used.  
 <link href="dist/css/bootstrap.min.css" rel="stylesheet">  
 ###### 3. Select a Theme Template
-Visit http://getbootstrap.com/getting-started/ .  Pick an example template from the ones listed on this page.  We selected http://getbootstrap.com/examples/starter-template/ .  Once on the template page we inspected the element through Google Chrome or Firefox and copied the HTML code into our base HTML file.  
+Visit http://getbootstrap.com/getting-started/ .  
+Pick an example template from the ones listed on this page.  
+We selected http://getbootstrap.com/examples/starter-template/ .  
+Once on the template page we inspected the element through Google Chrome or Firefox and copied the HTML code into our base HTML file.  
 ###### 4. Customize Template  
 We used a file named general.css and imported that into our base HTML file to customize our design on our pages.  This was used to override the default designs that Bootstrap had for fonts, containers, etc.  We also customized the content of the pages to fit the needs of our website.  
-We also chose to download the sorttable.js file from this address:  http://www.kryogenix.org/code/browser/sorttable/sorttable.js .  We set a path in our HTML file to include this file so that we could use it to make the tables on our pages sortable.
+We also chose to download the sorttable.js file from this address:  http://www.kryogenix.org/code/browser/sorttable/sorttable.js .  
+We set a path in our HTML file to include this file so that we could use it to make the tables on our pages sortable.
 
 
 #### Web Design
