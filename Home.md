@@ -14,6 +14,7 @@ This purpose of this report is to describe the process involved in creating a us
   
 #### Problem
 We are living in a time where information at your fingertips is prevalent.  People have become accustomed to being able to find facts and answers to questions with ease.  All a person has to do to find the name of an actor or year a movie was released is pull up their favorite database website and make a quick search and a couple of clicks and they have their answers.  We have become spoiled as a society with the ease of finding this information.  However, some websites and topics make the information-finding less easy.  
+  
 There are millions of football fans in the world.  If these football fans want to find information relating to specific players, teams, or divisions, they have to do more than a couple of clicks and a couple of searches.  To find NFL player information on the NFL website one would have to go to the NFL website, find the team the player plays with, go to the team's site, find the team roster, then click on the player name.  There are a similar number of clicks for team information and little information to be found regarding divisions.  Once on a particular player, team, or division page, it is not very easy to find other players, teams, or divisions.  You essentially have to go back and start the process over again.  Even if the process were easy, there is a lot of extra information that crowds the basic stats and facts a person might want to know.  The problem is NFL fans need a database that is quick and easy to use to find the basic facts they need to know.  
   
 ####Use Cases
@@ -50,10 +51,17 @@ Set a path in our HTML file to include this file so that you can use it to make 
 
 #### Web Design
 The home page of the website has a link to the About section as well as links to the Divisions, Players, and Teams pages.  
+  
 Each page, besides the home page, has a navigation bar that with links to the home page, divisions page, teams page, and players page.  
+  
 The divisions page has a table of divisions with five sortable attributes for each division.  These five attributes include conference, year founded, most recent champion, most division titles (team), most division titles (#).  The team names and division names are links to those pages.  There are currently 3 divisions listed.  
+  
 The teams page has a table of teams with six sortable attributes for each team.  These six attributes are division, city, state, stadium, coach, and year established.  The team name and division name are links to those specific pages. There are currently three teams listed.  
+  
 The players page has a table of players with seven sortable attributes for each player.  These seven attributes include number, team, position, college, height, weight, and seasons played.  The player name and team name are links to those specific pages.  There are currently three players listed.  
 Each individual player page has a photo, player number, team name, and a list of attributes for that player.  The team name is a link to that team's page.  The attributes include position, height, weight, seasons played, and college.  
+  
 On each individual team page there is a photo of the team logo and a list of attributes, which include, division, city, state, stadium, head coach, and year established.  The division name is a link to that division's page.  On the team page there is also a table with the team roster.  Each name on the roster is a link to that page.  
+  
 Each division's page has a list of attributes including conference, year founded, most recent champions, and most division titles.  There is also a list of the teams that are part of that division.  Each team name is a link to the team's page.
+  
