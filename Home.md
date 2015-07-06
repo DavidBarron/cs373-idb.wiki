@@ -51,8 +51,7 @@ The home page of the website has a link to the About section as well as links to
   
 Each page, besides the home page, has a navigation bar that with links to the home page, divisions page, teams page, and players page.  
   
-The divisions page has a table of divisions with five sortable attributes for each division.  These five attributes include conference, year founded, most recent champion, most division titles (team), most division titles (#).  The team names and division names are links to those pages.  There are currently 3 divisions listed.  To make the tables sortable can download the sorttable.js file from this address:  http://www.kryogenix.org/code/browser/sorttable/sorttable.js .  
-Set a path in the HTML file to include this file so that you can use it to make the tables on your pages sortable.
+The divisions page has a table of divisions with five sortable attributes for each division.  These five attributes include conference, year founded, most recent champion, most division titles (team), most division titles (#).  The team names and division names are links to those pages.  There are currently 3 divisions listed.  To make the tables sortable can download the sorttable.js file from this address: http://www.kryogenix.org/code/browser/sorttable/sorttable.js .  Set a path in the HTML file to include this file so that you can use it to make the tables on your pages sortable.
   
 The teams page has a table of teams with six sortable attributes for each team.  These six attributes are division, city, state, stadium, coach, and year established.  The team name and division name are links to those specific pages. There are currently three teams listed.  
   
