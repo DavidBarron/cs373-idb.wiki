@@ -36,7 +36,7 @@ https://pip.pypa.io/en/latest/installing.html#install-pip
 
 Now to set up Django for use with python3 you simply type “ sudo pip3 install Django” into your terminal and provide your administrator password when prompted. Finally, verify your installation by firing up the python3 shell and typing “import django” and “print(django.get_version())”.  
 
-A benefit of doing a pip installation is that pip will take care of things like uninstalling previous versions of django you may not be aware of before reinstalling the latest version. 
+NOTE: A benefit of doing a pip installation is that pip will take care of things like uninstalling previous versions of django you may not be aware of before reinstalling the latest version. This means that if you wish to update django later, you can run the same installation method listed above.
 
 For more details and other installation methods visit: 
 
