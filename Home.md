@@ -57,6 +57,12 @@ First, the project is created by running
 `django-admin startproject mysite`
 in the desired folder.
 
+That creates a `mysite` folder that is populated with a few python files, along with a `manage.py` in the current folder.
+
+To run the server use `python manage.py runserver`. If you've made changes to the server settings you'll need to precede that with a `$ python manage.py migrate`
+
+
+
 #### Setting Up Rackspace
 #### Using Bootstrap
 Bootstrap is an open-source framework that can be used to easily provide web design.  By implementing Bootstrap in your front-end development, you are able to create beautiful web pages.
