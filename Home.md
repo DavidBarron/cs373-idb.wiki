@@ -39,7 +39,7 @@ Return to your Apiary API and go to your settings (the icon is at the top and re
 The initial models were created based on the information we wish to collect (discussed in the Models section above) and by following this tutorial: https://apiary.io/blueprint
 TO BE CONTINUED
 #### Setting Up Django
-Installing Django is quick and easy using pip. First verify that you have pip installed by typing “pip -V” into your terminal. If you do not have pip installed, then follow these instructions to set it up:
+First verify that you have pip installed by typing “pip -V” into your terminal. If you do not have pip installed, then follow these instructions to set it up:
 
 https://pip.pypa.io/en/latest/installing.html#install-pip
 
@@ -50,6 +50,13 @@ NOTE: A benefit of doing a pip installation is that pip will take care of things
 For more details and other installation methods visit: 
 
 https://docs.djangoproject.com/en/1.8/intro/install/
+
+We followed this tutorial: https://docs.djangoproject.com/en/1.8/intro/tutorial01/ to set up the actual django application.
+
+First, the project is created by running
+`django-admin startproject mysite`
+in the desired folder.
+
 #### Setting Up Rackspace
 #### Using Bootstrap
 Bootstrap is an open-source framework that can be used to easily provide web design.  By implementing Bootstrap in your front-end development, you are able to create beautiful web pages.
