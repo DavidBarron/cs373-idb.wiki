@@ -30,6 +30,17 @@ Jordan is doing some preliminary research for his upcoming fantasy football draf
 #### Building Tests for Models
 #### Using Apiary to Build API
 #### Setting Up Django
+Installing Django is quick and easy using pip. First verify that you have pip installed by typing “pip -V” into your terminal. If you do not have pip installed, then follow these instructions to set it up:
+
+https://pip.pypa.io/en/latest/installing.html#install-pip
+
+Now to set up Django for use with python3 you simply type “ sudo pip3 install Django” into your terminal and provide your administrator password when prompted. Finally, verify your installation by firing up the python3 shell and typing “import django” and “print(django.get_version())”.  
+
+A benefit of doing a pip installation is that pip will take care of things like uninstalling previous versions of django you may not be aware of before reinstalling the latest version. 
+
+For more details and other installation methods visit: 
+
+https://docs.djangoproject.com/en/1.8/intro/install/
 #### Setting Up Rackspace
 #### Using Bootstrap
 Bootstrap is an open-source framework that can be used to easily provide web design.  By implementing Bootstrap in your front-end development, you are able to create beautiful web pages.
