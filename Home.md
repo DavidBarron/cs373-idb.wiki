@@ -92,7 +92,7 @@ Bootstrap is an open-source framework that can be used to easily provide web des
 ###### 1. Download Bootstrap  
 To implement Bootstrap you will first need to go to http://getbootstrap.com/ and click on "Download Bootstrap".  By doing this, you will be getting the current version which is currently v3.3.5. You will have to unzip the file and place it in your project folder.
 ###### 2. Import the bootstrap.min.css file  
-Set a path to the bootstrap.min.css file in your base HTML file so that Bootstrap CSS may be used.  
+Set a path to the bootstrap.min.css file in your base HTML file so that Bootstrap CSS may be used.  This link may need to be changed once your site is hosted.
 <link href="dist/css/bootstrap.min.css" rel="stylesheet">  
 ###### 3. Select a Theme Template
 Visit http://getbootstrap.com/getting-started/ .  
