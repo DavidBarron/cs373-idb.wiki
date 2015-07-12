@@ -41,7 +41,9 @@ and
 These modules can be imported in your python3 script as below:
 
 `import requests`
+
 `import re`
+
 `from bs4 import BeautifulSoup`
 
 NOTE: The following general procedure was utilized to scrape data for divisions, teams, and players. This section will only use a single team web page from ESPN to collect player data from a team as an example.  
