@@ -31,18 +31,18 @@ Jordan is doing some preliminary research for his upcoming fantasy football draf
 
 Regular Expressions (re) is a standard python library and installing both Beautiful Soup and Requests can be done with pip:
 
-pip3 install beautifulsoup4
+`pip3 install beautifulsoup4`
 
 
 and
 
-pip3 install requests
+`pip3 install requests`
 
 These modules can be imported in your python3 script as below:
 
-import requests
+`import requests
 import re
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup`
 
 NOTE: The following general procedure was utilized to scrape data for divisions, teams, and players. This section will only use a single team web page from ESPN to collect player data from a team as an example.  
 
