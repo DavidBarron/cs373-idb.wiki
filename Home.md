@@ -1,7 +1,6 @@
 
-#CharlieWork
-## Project Name: Yet Another Football Database
-###Team Members:
+#Yet Another Football Database
+###Team CharlieWork Members:
 Paulo Alves, Samantha Amador, David Barron, Nic Lam, Luis Lopez
   
   
