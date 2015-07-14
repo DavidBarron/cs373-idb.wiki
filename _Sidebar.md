@@ -1,3 +1,5 @@
+[Home](https://github.com/DavidBarron/cs373-idb/wiki)
+
 [Introduction](https://github.com/DavidBarron/cs373-idb/wiki/Introduction)
 
 [Data Scraping](https://github.com/DavidBarron/cs373-idb/wiki/Data-Scraping)
