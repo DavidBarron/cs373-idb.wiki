@@ -20,3 +20,7 @@ In order to “fetch” the data from the given Player Model and return to a var
 Right now, `player` has the Player Model with the desired attributes. Therefore it will be possible to test out the model by just comparing its attributes with our expected ones from the dictionary.
 
 Division model and Team model should have the same implementation for the test cases.
+
+***
+
+Next: [Using Apiary to Build API](https://github.com/DavidBarron/cs373-idb/wiki/Using-Apiary-to-Build-API)
