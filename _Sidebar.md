@@ -1,25 +1,19 @@
-[Introduction](https://github.com/DavidBarron/cs373-idb/wiki#introduction)
+[Introduction](https://github.com/DavidBarron/cs373-idb/wiki/Introduction)
 
-[Problem](https://github.com/DavidBarron/cs373-idb/wiki#problem)
+[Data Scraping](https://github.com/DavidBarron/cs373-idb/wiki/Data-Scraping)
 
-[Use Cases](https://github.com/DavidBarron/cs373-idb/wiki#use-cases)
+[Creating The Models](https://github.com/DavidBarron/cs373-idb/wiki/Creating-The-Models)
 
-[Data Scraping](https://github.com/DavidBarron/cs373-idb/wiki#data-scraping)
+[Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki/Populating-the-Database)
 
-[Creating The Models](https://github.com/DavidBarron/cs373-idb/wiki#creating-the-models)
+[Building Tests for Models](https://github.com/DavidBarron/cs373-idb/wiki/Building-Tests-For-Models)
 
-[Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki#populating-the-database)
+[Using Apiary to Build API](https://github.com/DavidBarron/cs373-idb/wiki/Using-Apiary-to-Build-API)
 
-[Building Tests for Models](https://github.com/DavidBarron/cs373-idb/wiki#building-tests-for-models)
+[Setting Up Django](https://github.com/DavidBarron/cs373-idb/wiki/Setting-Up-Django)
 
-[Using Apiary to Build API](https://github.com/DavidBarron/cs373-idb/wiki#using-apiary-to-build-api)
+[Setting Up Rackspace](https://github.com/DavidBarron/cs373-idb/wiki/Setting-Up-Rackspace)
 
+[Using Bootstrap](https://github.com/DavidBarron/cs373-idb/wiki/Using-Bootstrap)
 
-
-[Setting Up Django](https://github.com/DavidBarron/cs373-idb/wiki#setting-up-django)
-
-[Setting Up Rackspace](https://github.com/DavidBarron/cs373-idb/wiki#setting-up-rackspace)
-
-[Using Bootstrap](https://github.com/DavidBarron/cs373-idb/wiki#using-bootstrap)
-
-[Web Design](https://github.com/DavidBarron/cs373-idb/wiki#web-design)
+[Web Design](https://github.com/DavidBarron/cs373-idb/wiki/Web-Design)
