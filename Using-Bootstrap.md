@@ -11,7 +11,7 @@ Pick an example template from the ones listed on this page.
 We selected http://getbootstrap.com/examples/starter-template/ .  
 Once on the template page we inspected the element through Google Chrome or Firefox and copied the HTML code into our base HTML file.  
 ###### 4. Customize Template  
-Used a file named general.css and import that into the base HTML file to customize the design on your pages.  This is used to override the default designs that Bootstrap has for fonts, containers, etc.  You can also customize the content of the pages to fit the needs of your website.  
+Use a file named general.css and import that into the base HTML file to customize the design on your pages.  This is used to override the default designs that Bootstrap has for fonts, containers, etc.  You can also customize the content of the pages to fit the needs of your website.  
   
 ***
 
