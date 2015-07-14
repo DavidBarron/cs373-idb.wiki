@@ -20,3 +20,7 @@ in the desired folder.
 That creates a `mysite` folder that is populated with a few python files, along with a `manage.py` in the current folder.
 
 To run the server use `python manage.py runserver`. If you've made changes to the server settings you'll need to precede that with a `$ python manage.py migrate`
+
+***
+
+Next: [Setting Up Rackspace](https://github.com/DavidBarron/cs373-idb/wiki/Setting-Up-Rackspace)
