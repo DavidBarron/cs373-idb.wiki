@@ -93,7 +93,15 @@ Requests: http://docs.python-requests.org/en/latest/user/quickstart/
 
 Regular Expressions: https://docs.python.org/3.4/library/re.html
 
-#### Building Database Models
+####Creating the Models
+The initial models were created based on the information we wish to collect (discussed in the Models section above) and by following this tutorial: https://apiary.io/blueprint
+
+In order to connect the desire data to our code, specifically for Django, here’s how we setup the entire procedure: We have three classes of models (Division, Team and Player), and the local variables inside each models as the attributes, in order to provide data for each attributes, we have to use “models”, import from django.db, to assign a each variables to the object. Each models have different types of field, to suit our types of data we want to collect, for example, CharField, basically for regular String to display such as name, position or even height (has special “ ‘ “ for inches.), ForeignKey for looking up the map we create the name of the team, since we have same attribute for the Team, so it would be more convenience to lookup the entire object, instead of the string, so that’s how we initialize each models. Intuitively, each models should have the same type of implementation. 
+
+
+#### Populating the Database
+
+
 #### Building Tests for Models
 For now, we had summarised all of the necessary tests, basically three models with their corresponding attribute, to one file “test.py”. Of course we will expand it later on in the future.
 
@@ -128,11 +136,7 @@ Return to your Apiary API and go to your settings (the icon is at the top and re
 The API was created with [Djano REST Framework](http://www.django-rest-framework.org/). The tutorial we followed can be found [here](http://www.django-rest-framework.org/tutorial/quickstart/#testing-our-api). We created Serializers in `serializers.py`, and updated `views.py` and `urls.py` with corresponding logic to display them. [Part 3](http://www.django-rest-framework.org/tutorial/3-class-based-views/) of the tutorial shows the final syntax we used in `views.py` in order to only allow GET requests.
 
 Full Documentation of the API can be found on [Apiary](http://docs.yetanothernfldb.apiary.io/).
-    
-####Creating the Models
-The initial models were created based on the information we wish to collect (discussed in the Models section above) and by following this tutorial: https://apiary.io/blueprint
-
-In order to connect the desire data to our code, specifically for Django, here’s how we setup the entire procedure: We have three classes of models (Division, Team and Player), and the local variables inside each models as the attributes, in order to provide data for each attributes, we have to use “models”, import from django.db, to assign a each variables to the object. Each models have different types of field, to suit our types of data we want to collect, for example, CharField, basically for regular String to display such as name, position or even height (has special “ ‘ “ for inches.), ForeignKey for looking up the map we create the name of the team, since we have same attribute for the Team, so it would be more convenience to lookup the entire object, instead of the string, so that’s how we initialize each models. Intuitively, each models should have the same type of implementation.     
+        
 #### Setting Up Django
 First verify that you have pip installed by typing “pip -V” into your terminal. If you do not have pip installed, then follow these instructions to set it up:
 
