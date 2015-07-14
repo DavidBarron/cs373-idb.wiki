@@ -6,13 +6,15 @@
 
 [Data Scraping](https://github.com/DavidBarron/cs373-idb/wiki#data-scraping)
 
-[Building Database Models](https://github.com/DavidBarron/cs373-idb/wiki#building-database-models)
+[Creating The Models](https://github.com/DavidBarron/cs373-idb/wiki#creating-the-models)
+
+[Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki#populating-the-database)
 
 [Building Tests for Models](https://github.com/DavidBarron/cs373-idb/wiki#building-tests-for-models)
 
 [Using Apiary to Build API](https://github.com/DavidBarron/cs373-idb/wiki#using-apiary-to-build-api)
 
-[Creating The Models](https://github.com/DavidBarron/cs373-idb/wiki#creating-the-models)
+
 
 [Setting Up Django](https://github.com/DavidBarron/cs373-idb/wiki#setting-up-django)
 
