@@ -10,3 +10,7 @@ Return to your Apiary API and go to your settings (the icon is at the top and re
 The API was created with [Djano REST Framework](http://www.django-rest-framework.org/). The tutorial we followed can be found [here](http://www.django-rest-framework.org/tutorial/quickstart/#testing-our-api). We created Serializers in `serializers.py`, and updated `views.py` and `urls.py` with corresponding logic to display them. [Part 3](http://www.django-rest-framework.org/tutorial/3-class-based-views/) of the tutorial shows the final syntax we used in `views.py` in order to only allow GET requests.
 
 Full Documentation of the API can be found on [Apiary](http://docs.yetanothernfldb.apiary.io/).
+
+***
+
+Next: [Setting Up Django](https://github.com/DavidBarron/cs373-idb/wiki/Setting-Up-Django)
