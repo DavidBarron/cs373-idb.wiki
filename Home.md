@@ -130,7 +130,8 @@ Once that is in order, return to the github repository you wish your API to live
 Return to your Apiary API and go to your settings (the icon is at the top and resembles three parallel arrows). Scroll down to the bottom of the page and click on the repository you want to link to and finally on the “Go!” button. Once that is finished you can edit your API in either your local repository or in the Apiary site. Whenever you push changes to the master branch Apiary will automatically receive those changes, and converselly your master branch will be updated whenever you make chnages from the Apiary website and click on the “Save & commit” button while in the editor.
 
 ######Creating the API
-The API was created with [Djano REST Framework](http://www.django-rest-framework.org/). The tutorial we followed can be found [here](http://www.django-rest-framework.org/tutorial/quickstart/#testing-our-api).
+The API was created with [Djano REST Framework](http://www.django-rest-framework.org/). The tutorial we followed can be found [here](http://www.django-rest-framework.org/tutorial/quickstart/#testing-our-api). We created Serializers in `serializers.py`, and updated `views.py` and `urls.py` with corresponding logic to display them. [Part 3](http://www.django-rest-framework.org/tutorial/3-class-based-views/) of the tutorial shows the final syntax we used in `views.py` in order to only allow GET requests.
+Full Documentation of the API can be found on [Apiary](http://docs.yetanothernfldb.apiary.io/).
     
 ####Creating the Models
 The initial models were created based on the information we wish to collect (discussed in the Models section above) and by following this tutorial: https://apiary.io/blueprint
