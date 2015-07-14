@@ -16,7 +16,7 @@ Paulo Alves, Samantha Amador, David Barron, Nic Lam, Luis Lopez
 
 2. [Data Scraping](https://github.com/DavidBarron/cs373-idb/wiki/Data-Scraping)
 
-3. [Creating The Models]()
+3. [Creating The Models](https://github.com/DavidBarron/cs373-idb/wiki/Creating-The-Models)
 
 4. [Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki/Populating-the-Database)
 
