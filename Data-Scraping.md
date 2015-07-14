@@ -74,4 +74,4 @@ Regular Expressions: https://docs.python.org/3.4/library/re.html
 ***
 
 
-Next: [Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki/Populating-the-Database)
+Next: [Creating The Models](https://github.com/DavidBarron/cs373-idb/wiki/Creating-The-Models)
