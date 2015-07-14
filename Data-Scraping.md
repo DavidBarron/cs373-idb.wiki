@@ -70,4 +70,8 @@ Requests: http://docs.python-requests.org/en/latest/user/quickstart/
 
 Regular Expressions: https://docs.python.org/3.4/library/re.html
 
+
+***
+
+
 Next: [Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki/Populating-the-Database)
