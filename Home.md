@@ -1,9 +1,9 @@
+**Yet Another Football Database** is a project for Glenn Downing's CS373 at the University of Texas. It's an online database that lists the divisions, teams, and players of the NFL. [yetanotherfootballdb.me](yetanotherfootballdb.me)
 
-#Yet Another Football Database
+
 ###Team CharlieWork:
 Paulo Alves, Samantha Amador, David Barron, Nic Lam, Luis Lopez
   
-
 
   
 ###Table of Contents:
