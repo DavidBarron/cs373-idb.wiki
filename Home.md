@@ -43,45 +43,45 @@ These modules can be imported in your python3 script as below:
 
 NOTE: The following general procedure was utilized to scrape data for divisions, teams, and players. This section will only use a single team web page from ESPN to collect player data from a team as an example.  
 
-Example url = http://espn.go.com/nfl/team/roster/_/name/dal
+`Example url = http://espn.go.com/nfl/team/roster/_/name/dal`
 
 The first step is getting the HTML content from the website. This is done by passing the url of the website you wish to scrape into requests.get() and saving this in a variable.
 
-    r = requests.get(url)
+    `r = requests.get(url)`
 
  The second step is to pass the contents of this return value to Beautiful Soup and saving that as well.
 
-    soup = BeautifulSoup(r.content)
+    `soup = BeautifulSoup(r.content)`
 
 Beautiful Soup now has the HTML on that page and you are ready to start scraping data.  The 'find_all()' function in BeautifulSoup will likely be you best tool in finding the data you wish to collect. This function takes in a string which is the name of an HTML tag, and other optional arguments like the class associated with that tag. You can find  this HTML code by right clicking on an element in the website you are scraping and selecting the 'inspect element' option. This will open a panel with HTML code and moving your mouse cursor over the code will highlight the element on the page it is responsible for generating. Play around with this and determine if there is a simple pattern you can follow in your desired data. In our case for player data, the information we wanted to collect was displayed in a row-column format. The line of HTML appeared as follows:
 
-    <tr class="oddrow player-28-5209">
-	    <td>9</td>
-	    <td>
-	    	<a href="http://espn.go.com/nfl/player/_/id/5209/tony-romo">Tony Romo</a>
-	    </td>
-	    <td>QB</td>
-	    <td>35</td>
-	    <td>6-2</td>
-	    <td>230</td>
-	    <td>13</td>
-	    <td>Eastern Illinois</td>
-    </tr>
+`    <tr class="oddrow player-28-5209">`
+	    `<td>9</td>`
+	    `<td>`
+	    	`<a href="http://espn.go.com/nfl/player/_/id/5209/tony-romo">Tony Romo</a>`
+	    `</td>`
+	    `<td>QB</td>`
+	    `<td>35</td>`
+	    `<td>6-2</td>`
+	    `<td>230</td>`
+	    `<td>13</td>`
+	    `<td>Eastern Illinois</td>`
+    `</tr>`
 
-I could have told Beautiful Soup to collect information from every 'tr' tag that had an associated “ oddrow player-28-5209” class by doing the following:
+I could have told Beautiful Soup to collect information from every 'tr' tag that had an associated  `oddrow player-28-5209` class by doing the following:
 
-    data = soup.find_all("tr", { “class” : “oddrow player-28-5209”})
+    `data = soup.find_all("tr", { “class” : “oddrow player-28-5209”})`
 
-This works fine if every player entry in the page begins with a 'tr' tag and class line, but looking a few lines down you will see this isn't the case as the next player has a class ' evenrow player-28-3476' associated with it. This is where Regular Expressions come into play and I can reqrite the previous line as follows:
+This works fine if every player entry in the page begins with a 'tr' tag and class line, but looking a few lines down you will see this isn't the case as the next player has a class `evenrow player-28-3476` associated with it. This is where Regular Expressions come into play and I can reqrite the previous line as follows:
 
-    data = soup.find_all("tr", class_=re.compile("player-28"))
+    `data = soup.find_all("tr", class_=re.compile("player-28"))`
 
-Now we are telling Beautiful Soup that we want to collect information from every 'tr' tag that as a class associated with it that contains the string “player-28”. Finally we have all of the information we wish to collect, and the only thing remaining is to extract that data between the 'td' tags. You can iterate through each data segment using a regular for loop:
+Now we are telling Beautiful Soup that we want to collect information from every 'tr' tag that as a class associated with it that contains the string `player-28`. Finally we have all of the information we wish to collect, and the only thing remaining is to extract that data between the 'td' tags. You can iterate through each data segment using a regular for loop:
 
-    for player in data :
-            for attribute in player :
-                attribute = attribute.contents    # extract data between tags
-                print (attribute)
+`    for player in data :`
+            `for attribute in player :`
+                `attribute = attribute.contents    # extract data between tags`
+                `print (attribute)`
 
 Note that this will print the data between the 'td' tags but you can replace the print line with whatever you'd like, perhaps continue with other processing patters or dumping to a JSON file. 
 
@@ -97,23 +97,23 @@ Regular Expressions: https://docs.python.org/3.4/library/re.html
 #### Building Tests for Models
 For now, we had summarised all of the necessary tests, basically three models with their corresponding attribute, to one file “test.py”. Of course we will expand it later on in the future.
 
-In “test.py”, I organized the test cases based on Django style:
-First we import all the necessary modules such as “django.test.utils” for “setup_test_enviorment”, “django.core.urlresolvers” for “reverse”, “django.core.management” for “call_command”. THis section will reach the entire page if I include all the modules we need. 
+In `test.py`, I organized the test cases based on Django style:
+First we import all the necessary modules such as `django.test.utils` for `setup_test_enviorment`, `django.core.urlresolvers` for `reverse`, `django.core.management` for `call_command`. THis section will reach the entire page if I include all the modules we need. 
 
-Originally, we decide to perform the test cases based on the attributes from each models, for example, test attribute 01 from Model 01, attribute 01 from Model 02 then attribute 01 Model 03, but Django would create the entire object model with the given attributes, so why bother test attributes by attributes from each models, rather than test all of the attributes for each models at once.
+Originally, we decide to perform the test cases based on the attributes from each models, for example, `test attribute 01 from Model 01, attribute 01 from Model 02 then attribute 01 Model 03`, but Django would create the entire object model with the given attributes, so why bother test attributes by attributes from each models, rather than test all of the attributes for each models at once.
 
 For each model, rather than using the actual data with the given attributes found on the web. We create three dictionary with attributes of fake data for three fake models, such as 
-test_dict01 = {“Name”: [“Attr01”,”Attr02”,”Attr03”,...,”AttrN”]}
+`test_dict01 = {“Name”: [“Attr01”,”Attr02”,”Attr03”,...,”AttrN”]}`
 
-then we construct a Player Object by calling “Player.objects.create”, with the parameter of 
-attr01 = “attr01”
-attr02 = “attr02”
-attr03 = “attr03”
-…
+then we construct a Player Object by calling `Player.objects.create`, with the parameter of 
+`attr01 = “attr01”`
+`attr02 = “attr02”`
+`attr03 = “attr03”`
+`…`
 Since python can pre-assign parameters for the given function, therefore there is no need to worry about the misposition of parameters for the function.
-In order to “fetch” the data from the given Player Model and return to a variable of “player”, we used “Player.object.get” with the parameter of one of the attributes assigned to the Player Object, so Django can return the given Model by matches the attributes for the corresponding Model.
+In order to “fetch” the data from the given Player Model and return to a variable of `player`, we used `Player.object.get` with the parameter of one of the attributes assigned to the Player Object, so Django can return the given Model by matches the attributes for the corresponding Model.
 
-Right now, “player” supposes have the Player Model with the desire attributes, therefore it’s eventually possible to test out the model, by just comparing its attributed with our expected one from the dictionary.
+Right now, `player` supposes have the Player Model with the desire attributes, therefore it’s eventually possible to test out the model, by just comparing its attributed with our expected one from the dictionary.
 
 Inductively, Division model and Team model should have the same implementation for the test cases.
 #### Using Apiary to Build API
@@ -165,7 +165,7 @@ Bootstrap is an open-source framework that can be used to easily provide web des
 To implement Bootstrap you will first need to go to http://getbootstrap.com/ and click on "Download Bootstrap".  By doing this, you will be getting the current version which is currently v3.3.5. You will have to unzip the file and place it in your project folder.
 ###### 2. Import the bootstrap.min.css file  
 Set a path to the bootstrap.min.css file in your base HTML file so that Bootstrap CSS may be used.  This link may need to be changed once your site is hosted.
-<link href="dist/css/bootstrap.min.css" rel="stylesheet">  
+`<link href="dist/css/bootstrap.min.css" rel="stylesheet">`
 ###### 3. Select a Theme Template
 Visit http://getbootstrap.com/getting-started/ .  
 Pick an example template from the ones listed on this page.  
