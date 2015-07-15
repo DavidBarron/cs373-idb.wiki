@@ -43,6 +43,7 @@ Edit the Django project's `settings.py` to include the following:
 
 In the main project folder (`/yafootballdb/`) there are 3 files named `create_divisions.py`, `create_teams.py`,  and `create_players.py`. Running these files with the Django shell will populate the database.
 
+    >python3 manage.py migrate
     >python3 manage.py shell < create_divisions.py
     >python3 manage.py shell < create_teams.py
     >python3 manage.py shell < create_players.py
