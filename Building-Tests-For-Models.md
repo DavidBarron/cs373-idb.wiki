@@ -1,4 +1,3 @@
-#### Building Tests for Models
 We have summarized all of the necessary tests.  Basically there are three models with their corresponding attributes in one file “test.py”.
 
 In `test.py`, we organized the test cases based on Django style:
