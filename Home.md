@@ -28,6 +28,10 @@ Paulo Alves, Samantha Amador, David Barron, Nic Lam, Luis Lopez
 
 6. [Using Apiary to Build API](https://github.com/DavidBarron/cs373-idb/wiki/Using-Apiary-to-Build-API)
 
+    - [Setting Up Apiary](https://github.com/DavidBarron/cs373-idb/wiki/Using-Apiary-to-Build-API#setting-up-apiary)
+
+    - [Creating The API](https://github.com/DavidBarron/cs373-idb/wiki/Using-Apiary-to-Build-API#creating-the-api)
+
 7. [Setting Up Django](https://github.com/DavidBarron/cs373-idb/wiki/Setting-Up-Django)
 
 8. [Setting Up Rackspace](https://github.com/DavidBarron/cs373-idb/wiki/Setting-Up-Rackspace)
