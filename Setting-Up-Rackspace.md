@@ -36,6 +36,8 @@ First, you'll need to install all the tools needed to run the server. You'll wan
 
 
 
+Next, you'll need to create and populate the database on the server. Instructions for doing so can be found [here](https://github.com/DavidBarron/cs373-idb/wiki/Creating-and-Populating-the-Database)
+
 To get the server running screen into an alternate window, then run the server. This is necessary to prevent the server from turning off when your terminal window times out, or is closed.
 
     >screen
