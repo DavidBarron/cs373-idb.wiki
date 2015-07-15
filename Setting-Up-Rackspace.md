@@ -29,7 +29,7 @@ Send the public key to the server with:
 
 ###Running The Server
 
-To get the server running screen into an alternate window, then run the server:
+To get the server running screen into an alternate window, then run the server. This is necessary to prevent the server from turning off when your terminal window times out, or is closed.
 
     >screen
     >sudo ufw allow 80
