@@ -20,9 +20,9 @@ Paulo Alves, Samantha Amador, David Barron, Nic Lam, Luis Lopez
 
 4. [Creating And Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki/Creating-and-Populating-the-Database)
 
-    -[Creating The Database](https://github.com/DavidBarron/cs373-idb/wiki/Creating-and-Populating-the-Database#creating-the-database)
+    - [Creating The Database](https://github.com/DavidBarron/cs373-idb/wiki/Creating-and-Populating-the-Database#creating-the-database)
 
-    -[Populating The Database](https://github.com/DavidBarron/cs373-idb/wiki/Creating-and-Populating-the-Database#populating-the-database)
+    - [Populating The Database](https://github.com/DavidBarron/cs373-idb/wiki/Creating-and-Populating-the-Database#populating-the-database)
 
 5. [Building Tests for Models](https://github.com/DavidBarron/cs373-idb/wiki/Building-Tests-For-Models)
 
