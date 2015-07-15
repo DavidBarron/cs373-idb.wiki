@@ -21,11 +21,7 @@ Grant the user `admin` access to the database with:
     >psql
     >GRANT ALL PRIVILEGES ON DATABASE mydb TO admin;
 
-
-
-###Populating the Database
-
-You'll need to install a backend for PostgreSQL:
+You'll need to install a backend for PostgreSQL. We'll use Psycopg2:
 
     >pip install psycopg2
 
@@ -42,6 +38,16 @@ Edit the Django project's `settings.py` to include the following:
             'PORT': '',                      # Set to empty string for default.
         }
     }
+
+###Populating the Database
+
+In the main project folder (`/yafootballdb/`) there are 3 files named `create_divisions.py`, `create_teams.py`,  and `create_players.py`. Running these files with the Django shell will populate the database.
+
+    >python3 manage.py shell < create_divisions.py
+    >python3 manage.py shell < create_teams.py
+    >python3 manage.py shell < create_players.py
+
+They must be run in that order.
 
 
 ***
