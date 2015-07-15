@@ -4,22 +4,22 @@ We followed [this](https://www.digitalocean.com/community/tutorials/how-to-insta
 
 First install PostgreSQL with:
 
-    sudo apt-get install libpq-dev python-dev
-    sudo apt-get install postgresql postgresql-contrib
+    >sudo apt-get install libpq-dev python-dev
+    >sudo apt-get install postgresql postgresql-contrib
 
 Next, set up the server with:
 
-    sudo su - postgres
+    >sudo su - postgres
 
 Your terminal should now read `postgres@yourserver`. To create your database and a user run:
 
-    createdb mydb
-    createuser -P admin
+    >createdb mydb
+    >createuser -P admin
 
 Grant the user `admin` access to the database with:
 
-    psql
-    GRANT ALL PRIVILEGES ON DATABASE mydb TO admin;
+    >psql
+    >GRANT ALL PRIVILEGES ON DATABASE mydb TO admin;
 
 
 
