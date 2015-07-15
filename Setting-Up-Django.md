@@ -1,4 +1,3 @@
-#### Setting Up Django
 First verify that you have pip installed by typing “pip -V” into your terminal. If you do not have pip installed, then follow these instructions to set it up:
 
 https://pip.pypa.io/en/latest/installing.html#install-pip
