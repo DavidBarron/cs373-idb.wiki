@@ -28,6 +28,13 @@ Send the public key to the server with:
     >ssh-copy-id user@123.45.56.78
 
 ###Running The Server
+First, you'll need to install all the tools needed to run the server. You'll want to do this in a virtual environment.
+
+    >sudo apt-get -y install git python-pip python-virtualenv
+    >virtualenv my-venv
+    >source my-venv/bin/activate
+
+
 
 To get the server running screen into an alternate window, then run the server. This is necessary to prevent the server from turning off when your terminal window times out, or is closed.
 
