@@ -6,4 +6,4 @@ We have three classes of models (Division, Team, and Player).  There are local v
 
 ***
 
-[Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki/Populating-the-Database)
+Next [Creating And Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki/Creating-and-Populating-the-Database)
