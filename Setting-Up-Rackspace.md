@@ -34,7 +34,10 @@ First, you'll need to install all the tools needed to run the server. You'll wan
     >virtualenv my-venv
     >source my-venv/bin/activate
 
+Download all the modules needed for the server to run:
 
+    >pip install Django
+    >pip install 
 
 Next, you'll need to create and populate the database on the server. Instructions for doing so can be found [here](https://github.com/DavidBarron/cs373-idb/wiki/Creating-and-Populating-the-Database)
 
