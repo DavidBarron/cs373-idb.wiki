@@ -1,4 +1,3 @@
-#### Introduction  
 The purpose of this report is to describe the process involved in creating a useful website with the use of a variety of tools.  Such tools include HTML, CSS, Bootstrap, Django and Javascript.  This report will take you through the process of developing the API, creating a basic structure for the website's pages, collection of the data needed to populate the individual pages, and the process of creating the dynamic pages using the data.  The end goal will be to have an attractive, useful, and easy to use website.  
   
 #### Problem
