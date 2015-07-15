@@ -6,7 +6,7 @@
 
 3. [Creating The Models](https://github.com/DavidBarron/cs373-idb/wiki/Creating-The-Models)
 
-4. [Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki/Populating-the-Database)
+4. [Creating And Populating the Database](https://github.com/DavidBarron/cs373-idb/wiki/Creating-and-Populating-the-Database)
 
 5. [Building Tests for Models](https://github.com/DavidBarron/cs373-idb/wiki/Building-Tests-For-Models)
 
