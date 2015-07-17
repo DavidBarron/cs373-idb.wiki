@@ -1,4 +1,4 @@
-For this Planning Poker activity, we have totally **19 stories**, each with 3 sentences or less, in order to deliver the straight-forward instruction for the situation. Here are our stories along with the estimation time in hour:
+For the Planning Poker, we have totally **19 stories**, each with 3 sentences or less, in order to deliver the straight-forward instruction for the situation. Here are our stories along with the estimation time in hour:
 
 * Rewrite technical report to make it less specific to certain technologies. | Est.: 2 |	
 	
