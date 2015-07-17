@@ -20,4 +20,4 @@
 
 10. [Web Design](https://github.com/DavidBarron/cs373-idb/wiki/Web-Design)
 
-11. [Poker] ()
+11. [Poker] (https://github.com/DavidBarron/cs373-idb/wiki/Planning-Poker)
