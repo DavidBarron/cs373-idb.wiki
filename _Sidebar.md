@@ -22,4 +22,4 @@
 
 11. [Poker] (https://github.com/DavidBarron/cs373-idb/wiki/Planning-Poker)
 
-12. [Exercise Other Api] (https://github.com/DavidBarron/cs373-idb/wiki/Exercise-Other-Api)
+12. [Exercise Other API] (https://github.com/DavidBarron/cs373-idb/wiki/Exercise-Other-API)
