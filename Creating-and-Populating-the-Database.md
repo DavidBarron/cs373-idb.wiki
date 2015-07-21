@@ -20,6 +20,7 @@ Grant the user `admin` access to the database with:
 
     >psql
     >GRANT ALL PRIVILEGES ON DATABASE mydb TO admin;
+    >ALTER USER admin WITH SUPERUSER;
 
 You'll need to install a backend for PostgreSQL. We'll use Psycopg2:
 
