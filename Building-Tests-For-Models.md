@@ -22,6 +22,10 @@ Right now, `player` has the Player model with the desired attributes. Therefore 
 
 The same implementation can be used to test the Division and Team models.
 
+To create unit tests for the individual models, we used our page's API.  We found a specific division, team, or player and looked them up with their IDs on our API page.   `yetanotherfootballdb.me/api/divisions/ID#`  
+Same as above for teams and players.  
+Then we wrote tests comparing the expected values of those  models and the actual values that were given.
+
 ***
 
 Next: [Using Apiary to Build API](https://github.com/DavidBarron/cs373-idb/wiki/Using-Apiary-to-Build-API)
