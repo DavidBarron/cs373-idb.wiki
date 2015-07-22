@@ -37,3 +37,30 @@ recipe = response_data[random.randint(0,498)]
 With the line above, Python will randomly choose 5 of the dictionaries about recipes in the dictionary in random order. (Random within Random, ha)
 
 To create a better display experience, for each of the dictionaries, we only choose the name of the recipes and their corresponding images, in order to present the data in a simplicity form...come on, at least it featured a link to each receipt to navigate back to their webpage.
+
+After we stored them as a mini tuples in a big tuple by 
+
+context_dict = {'recipe_info' : context_tup}
+we returned it with the target container, in this case “other_api_page.html” by
+
+return render_to_response('other_api_page.html', context_dict, context)
+
+In other_api_page.html, just like how we popularize data from other modes
+We created a for loop in the table body
+
+<tbody>
+{% for name, img, recipe_id in recipe_info%}
+
+Clarity: 
+name, img, recipe_id are the attribute of their JSON files.  
+recipe_info is the name of the dictionary we returned from views.py
+
+We print out their name of the food
+<th>{{name}}</th> 
+
+and display the image and the link of the food
+<th><a href="{{recipe_id}}"><img src="{{img}}"></a></th>
+
+As seen in 
+<a href="{{recipe_id}}">
+We utilize their recipe_id to feature a navigation back to their specific recipe website while displaying the picture of it directly with <img src="{{img}}">, we were be able to navigate back to the specific food choices, as they stick their link with their recipe_id, so I am very thankful for that.
