@@ -62,5 +62,5 @@ and display the image and the link of the food
 <th><a href="{{recipe_id}}"><img src="{{img}}"></a></th>
 
 As seen in 
-<a href="{{recipe_id}}">
+"<a href="{{recipe_id}}">"
 We utilize their recipe_id to feature a navigation back to their specific recipe website while displaying the picture of it directly with <img src="{{img}}">, we were be able to navigate back to the specific food choices, as they stick their link with their recipe_id, so I am very thankful for that.
