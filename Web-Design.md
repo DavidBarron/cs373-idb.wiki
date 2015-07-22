@@ -6,8 +6,8 @@ Each page, has a navigation bar with links to the home page, divisions page, tea
 The divisions page has a table of divisions with five sortable attributes for each division.  These five attributes include conference, year founded, most recent champion, most division titles (team), most division titles (#).  The team names and division names are links to those pages.  The table is set to display all eight divisions with no options to show more or a fewer number of divisions.  The table also has a search ability to narrow down to a specific division or attribute.
 
 To make the tables sortable you can use these two scripts in your html:  
-http://cdn.datatables.net/1.10.2/js/jquery.dataTables.min.js
-http://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js   
+`http://cdn.datatables.net/1.10.2/js/jquery.dataTables.min.js`
+`http://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js`   
 These scripts also allow you to make the options of how many elements to display and pagination.
   
 The teams page has a table of teams with six sortable attributes for each team.  These six attributes are division, city, state, stadium, coach, and year established.  The team name and division name are links to those specific pages. All of the 32 teams are currently listed, but only 10 are initially displayed.  This number can be changed with the dropdown menu. A user can also click through all the different pages of 10 elements each.  There is also a search option to narrow down to a specific attribute or team.
