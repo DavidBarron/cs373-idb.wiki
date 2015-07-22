@@ -39,3 +39,7 @@ Paulo Alves, Samantha Amador, David Barron, Nic Lam, Luis Lopez
 9. [Using Bootstrap](https://github.com/DavidBarron/cs373-idb/wiki/Using-Bootstrap)
 
 10. [Web Design](https://github.com/DavidBarron/cs373-idb/wiki/Web-Design)
+
+11. [Planning Poker] (https://github.com/DavidBarron/cs373-idb/wiki/Planning-Poker)
+
+12. [Exercise Other API] (https://github.com/DavidBarron/cs373-idb/wiki/Exercise-Other-API)
