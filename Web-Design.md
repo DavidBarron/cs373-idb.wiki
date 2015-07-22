@@ -15,4 +15,7 @@ Each individual player page has a photo, player number, team name, and a list of
 On each individual team page there is a photo of the team logo and a list of attributes, which include, city, state, stadium, head coach, number of conference championships, number of Super Bowl championships and year established.  The division name is a link to that division's page.  On the team page there is also a picture of the stadium, link to a mpa, and the team roster.  Each name on the roster is a link to that page.  
   
 Each division's page has a list of attributes including conference, year founded, most recent champions, and most division titles.  There is also a list of the teams that are part of that division.  Each team name is a link to the team's page.
-  
+    
+***
+
+Next: [Planning Poker] (https://github.com/DavidBarron/cs373-idb/wiki/Planning-Poker)
