@@ -25,4 +25,13 @@ request = Request(url+"api/recipes")
 
 It’s often easier to split them into two parts, for easy changing.
 
-As usual, we then loaded...
+As usual, we then loaded the API through 
+response_data = loads(response_body)
+
+Rather than bringing all of the favors of receipts from their website, we decide to generate randomly from their lists, so we pick 5 out of the 499 items from their JSON files by
+for x in range(5):
+recipe = response_data[random.randint(0,498)] 
+
+With the line above, Python will randomly choose 5 of the dictionaries about recipes in the dictionary in random order. (Random within Random, ha)
+
+To create a better display experience, for each of the dictionaries, we only choose the name of the recipes and their corresponding images, in order to display the data in a simplicity form, and also featured a link of each receipt to navigate back to their webpage.
