@@ -1,1 +1,1 @@
-I wuf Aseal
+Ok I love Corgi too
