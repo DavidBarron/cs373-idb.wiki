@@ -25,3 +25,7 @@
 12. [Exercise Other API] (https://github.com/DavidBarron/cs373-idb/wiki/Exercise-Other-API)
 
 13. [Tests Page and 404 Page](https://github.com/DavidBarron/cs373-idb/wiki/Tests-Page-and-404-Page)
+
+14. [Search](https://github.com/DavidBarron/cs373-idb/wiki/Search)
+
+15. [Tools Used](https://github.com/DavidBarron/cs373-idb/wiki/Tools-Used)
