@@ -1,5 +1,1 @@
-GUI: Bootstrap  
-Frontend: Javascript  
-Backend: Python, Django, Swiftype  
-Database: PostgreSQL  
-Website Hosted on Rackspace  
+Our front end was written in HTML and CSS, using the [Bootstrap](http://getbootstrap.com/) library. We use Javascript to format our tables with search, pagination, and sorting. Our backend is in Python using Django. We use [Swiftype](https://swiftype.com/) for website-wide search. Our database is in PostreSQL using Psycopg2. Our website is hosted on Rackspace. We used [Plan IT Poker](http://www.planitpoker.com/board/#/rooms) for planning and time management.
