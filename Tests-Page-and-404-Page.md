@@ -1,1 +1,3 @@
-asdf
+#Running Unit Tests from Website
+
+The python os.system() command allows for a command to be issued and run in a subshell. In the views.py function that emits the HTTP response, the command that is normally issued to run the django tests can be run using this function call, specifying the file the output should go to. The tests will run as they usually do, and once that the process  terminates, the output file can be opened, read into string to be sent off with the response, and loaded dynamically onto the HTML.
