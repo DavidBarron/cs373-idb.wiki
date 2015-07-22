@@ -1,19 +1,18 @@
-I was so happy about implementing API page from "Volume.Max[]" originally, since sport is obviously related to music, thus the website may indeed suggested the favor of music played based on our models, until Dr Downing decides to adjust the order of based on the Group page, so all of our music selection for different teams had suddenly turned to foods, as if we were trying to sponsor foods to the each players through the website, and we were quite hungry during that time after 6 hours of the construction. Even thought, materials had been swapped from music to food, we still did expected this Spanish Inquisition.
+I was so happy about implementing the API page from "Volume.Max[]" originally, since sport is obviously related to music, thus the website may integrate a feature from them, for suggesting the favor of music to be played, until Dr Downing decides to adjust the order of exercising other's API page based on the Group page, so all of the suddenly our music selection had turned to foods, as if sponsoring foods to each players through the website, and we were quite hungry during that time after 6 hours of construction. Even thought, materials had been swapped from music to food, we still did expected this Spanish Inquisition.
 
-In order to implement it, we first created a blank html page as a “container” to popularize their data called 
+In order to implement so, we first created a blank html page as a “container” to popularize their data (just like what we did for our model basically) called 
 
-other_api_page.html from
+other_api_page.html
+
+Recall: we stored all of our containers at
 template/yafootballdb
-(just like what we did for our model basically)
 
-then headed to their Application Program Interface (API ← Original Name for extending word count (hehe...)) pages through
+then headed to their Application Program Interface (API ← Original Name for extending word count (hehe...)) pages, along with their models categories, through
+
 http://8bytedining.me/api/ 
-
-along with their models categories 
-
 (/Recipe, /Ingredient, /Cuisine). 
 
-Since the idea of their webpage was all about foods, as keep mentioning above, thus it would be a good idea to only utilize their recipe models for our webpage, 
+Since the only idea I thought about their webpage was foods, as keep mentioning above, it would be a good idea to only utilize their Recipe models for our webpage, 
 
 Before we started implementing the Other’s API features, it is necessary to configure the URL for better display of our link, thus in urls.py, we awake the features by calling
 
