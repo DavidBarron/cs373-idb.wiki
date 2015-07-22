@@ -43,3 +43,5 @@ Paulo Alves, Samantha Amador, David Barron, Nic Lam, Luis Lopez
 11. [Planning Poker] (https://github.com/DavidBarron/cs373-idb/wiki/Planning-Poker)
 
 12. [Exercise Other API] (https://github.com/DavidBarron/cs373-idb/wiki/Exercise-Other-API)
+
+13. [Tests Page and 404 Page](https://github.com/DavidBarron/cs373-idb/wiki/Tests-Page-and-404-Page)
