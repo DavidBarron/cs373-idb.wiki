@@ -6,12 +6,14 @@ To implement Bootstrap you will first need to go to http://getbootstrap.com/ and
 Set a path to the bootstrap.min.css file in your base HTML file so that Bootstrap CSS may be used.  This link may need to be changed once your site is hosted.
 `<link href="dist/css/bootstrap.min.css" rel="stylesheet">`
 ###### 3. Select a Theme Template
-Visit http://getbootstrap.com/getting-started/ .  
+Visit 'http://getbootstrap.com/getting-started/' .  
 Pick an example template from the ones listed on this page.  
-We selected http://getbootstrap.com/examples/starter-template/ .  
-Once on the template page we inspected the element through Google Chrome or Firefox and copied the HTML code into our base HTML file.  
+We initially selected 'http://getbootstrap.com/examples/starter-template/' .  
+Once on the template page we inspected the element or viewed the developer source through Google Chrome or Firefox and copied the HTML code into our base HTML file.  
+After submitting our first two phases, we decided that we were not happy with the look of our page and revamped a lot of it.  To do so, we selected new templates from `http://startbootstrap.com/`.  We used ended up using templates from this site on the rest of our pages.  Instead of inspecting element or viewing page source and copying all of the html, these templates come with files that can be downloaded and unzipped.  These include css that can be customized as well as a sample HTML file that can be tinkered with the fit your page's needs.
 ###### 4. Customize Template  
-Use a file named general.css and import that into the base HTML file to customize the design on your pages.  This is used to override the default designs that Bootstrap has for fonts, containers, etc.  You can also customize the content of the pages to fit the needs of your website.  
+Initially we used a file named general.css and imported that into our base HTML file to customize the design of our pages.  This was used to override the default designs that Bootstrap has for fonts, containers, etc.  
+When we decided to revamp our design on all pages, we decided that having one general.css file that all pages used was impractical, especially if we used the same templates, but wanted different styling.  To combat this, we created different css files for specific pages when needed.  If we were only making a minor change, we made the change inline instead.  
   
 ***
 
