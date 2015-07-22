@@ -5,3 +5,7 @@ The python os.system() command allows for a command to be issued and run in a su
 #404 Page
 
 The 404 Page is reached when the URL of a desired page does not match any of the patterns specified in urls.py or when a page that does match a pattern tries to load information before sending its HTTP response but an error is encountered in the views.py function. This error handling is implemented by having the former error traverse the url patterns until it caught in the final 404 catch-all pattern and the latter by including try/except blocks inside the views functions.   
+
+***
+
+Next: [Search](https://github.com/DavidBarron/cs373-idb/wiki/Search)
