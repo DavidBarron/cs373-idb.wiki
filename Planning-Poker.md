@@ -37,3 +37,7 @@ For the Planning Poker, we have totally **19 stories**, each with 3 sentences or
 * Embed social media. | Est.: 3
 
 * Update wiki with dynamic webpage stuff. | Est.: 2
+
+***
+
+Next: [Exercise Other API] (https://github.com/DavidBarron/cs373-idb/wiki/Exercise-Other-API)
