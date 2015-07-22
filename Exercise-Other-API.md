@@ -59,7 +59,7 @@ We print out their name of the food
 <th>{{name}}</th> 
 
 and display the image and the link of the food
-<th><a href="{{recipe_id}}"><img src="{{img}}"></a></th>
+`<th><a href="{{recipe_id}}"><img src="{{img}}"></a></th>`
 
 As seen in 
 `<a href="{{recipe_id}}">`
