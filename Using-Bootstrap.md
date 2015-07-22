@@ -15,4 +15,4 @@ Use a file named general.css and import that into the base HTML file to customiz
   
 ***
 
-[Web Design](https://github.com/DavidBarron/cs373-idb/wiki/Web-Design)
+Next: [Web Design](https://github.com/DavidBarron/cs373-idb/wiki/Web-Design)
